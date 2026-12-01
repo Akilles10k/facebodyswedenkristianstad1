@@ -175,11 +175,13 @@ export default function App() {
               <h2>Behandlingar</h2>
             </div>
             <nav className="menu__jump" aria-label="Hoppa i prislistan">
-              {CATEGORIES.map((category) => (
-                <a key={category.id} href={`#cat-${category.id}`}>
-                  {category.label}
-                </a>
-              ))}
+              <div className="menu__jump-row">
+                {CATEGORIES.map((category) => (
+                  <a key={category.id} href={`#cat-${category.id}`}>
+                    {category.label}
+                  </a>
+                ))}
+              </div>
             </nav>
             {CATEGORIES.map((category) => (
               <MenuGroup
