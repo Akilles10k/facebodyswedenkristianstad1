@@ -447,15 +447,18 @@ p {
   position: sticky;
   top: var(--nav);
   z-index: 5;
-  background: #111111;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--bg);
+  padding: 14px 0;
 }
 
 .menu__jump-row {
   display: flex;
-  gap: 18px;
+  gap: 22px;
+  align-items: center;
   overflow-x: auto;
-  padding: 22px 0;
+  background: #111111;
+  border-radius: 10px;
+  padding: 13px 22px;
   scrollbar-width: none;
 }
 
@@ -1303,15 +1306,16 @@ p {
   }
 
   .menu__jump {
-    top: calc(var(--nav) + env(safe-area-inset-top) - 10px);
+    top: calc(var(--nav) + env(safe-area-inset-top));
+    padding: 10px 0;
   }
 
   .menu__jump-row {
     flex-wrap: wrap;
-    row-gap: 0;
-    column-gap: 14px;
+    row-gap: 2px;
+    column-gap: 16px;
     overflow: visible;
-    padding: 12px 0 6px;
+    padding: 10px 16px;
   }
 
   .menu__jump a {
