@@ -55,62 +55,27 @@ export const SITE = {
 
 export type HeroSlide = {
   id: string;
-  image?: string;
-  alt?: string;
+  image: string;
+  alt: string;
   position?: string;
   tone: "light" | "dark";
   kicker: string;
   title: string;
-  emphasis?: string;
   text: string;
 };
 
-/**
- * Swap `image` for the clinic's own files in public/hero.
- * Facebook links are not direct image files, so the first prototype
- * uses stills plus the clinic's own campaign lines.
- */
 const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 
-export const HERO_SLIDES: HeroSlide[] = [
-  {
-    id: "valkommen",
-    image: asset("hero/klinik.jpg"),
-    alt: "Ljust stilleben med handduk, flaska och tulpaner.",
-    position: "center 70%",
-    tone: "light",
-    kicker: "Kristianstad",
-    title: "Ansikte, kropp och leende",
-    text: "Kliniken vid Högskolan. Boka tid och betala med Swish eller på plats.",
-  },
-  {
-    id: "tandsmycke",
-    tone: "dark",
-    kicker: "Leende",
-    title: "Tandsmycke och tandblekning",
-    text: "Tandblekning och tandsmycke tillsammans, 1 490 kr.",
-  },
-  {
-    id: "hud",
-    image: asset("hero/ansikte.jpg"),
-    alt: "Ansiktsbehandling där en mask penslas på i ett ljust rum.",
-    position: "center 40%",
-    tone: "dark",
-    kicker: "Hud",
-    title: "Hudvård",
-    text: "Peeling, microneedling och Hollywoodbehandling. Legitimerad personal.",
-  },
-  {
-    id: "kropp",
-    image: asset("hero/massage.jpg"),
-    alt: "Massage med olja i ett lugnt behandlingsrum.",
-    position: "center 65%",
-    tone: "dark",
-    kicker: "Kropp",
-    title: "Massage",
-    text: "Klassisk massage och avslappning. Friskvård via Epassi går bra.",
-  },
-];
+export const HERO: HeroSlide = {
+  id: "hud",
+  image: asset("hero/ansikte.jpg"),
+  alt: "Ansiktsbehandling där en mask penslas på i ett ljust rum.",
+  position: "center 40%",
+  tone: "dark",
+  kicker: "Kristianstad",
+  title: "Ansikte, kropp och leende",
+  text: "Kliniken vid Högskolan. Boka tid och betala med Swish eller på plats.",
+};
 
 export const CATEGORIES: Category[] = [
   {

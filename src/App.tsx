@@ -113,7 +113,7 @@ export default function App() {
       </header>
 
       <main id="innehall">
-        <Hero hold={menuOpen || bookingOpen} onBook={() => openBooking()} />
+        <Hero onBook={() => openBooking()} />
 
         <section className="intro">
           <div className="wrap intro__grid">
