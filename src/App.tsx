@@ -174,15 +174,17 @@ export default function App() {
               <p className="eyebrow">Prislista</p>
               <h2>Behandlingar</h2>
             </div>
-            <nav className="menu__jump" aria-label="Hoppa i prislistan">
-              <div className="menu__jump-row">
-                {CATEGORIES.map((category) => (
-                  <a key={category.id} href={`#cat-${category.id}`}>
-                    {category.label}
-                  </a>
-                ))}
-              </div>
-            </nav>
+          </div>
+          <nav className="menu__jump" aria-label="Hoppa i prislistan">
+            <div className="wrap menu__jump-row">
+              {CATEGORIES.map((category) => (
+                <a key={category.id} href={`#cat-${category.id}`}>
+                  {category.label}
+                </a>
+              ))}
+            </div>
+          </nav>
+          <div className="wrap">
             {CATEGORIES.map((category) => (
               <MenuGroup
                 key={category.id}
