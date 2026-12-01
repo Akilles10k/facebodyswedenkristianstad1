@@ -86,12 +86,17 @@ export default function App() {
             <a href="#omdomen" onClick={closeMenu}>
               Omdöme
             </a>
-            <a href={SITE.phoneHref}>Ring</a>
-            <button type="button" className="btn btn--ink nav__sheet-book" onClick={() => openBooking()}>
+            <a className="nav__sheet-phone" href={SITE.phoneHref}>
+              {SITE.phone}
+            </a>
+            <button type="button" className="nav__sheet-book" onClick={() => openBooking()}>
               Boka tid
             </button>
           </nav>
-          <button type="button" className="btn btn--ink nav__cta" onClick={() => openBooking()}>
+          <a className="nav__phone" href={SITE.phoneHref}>
+            {SITE.phone}
+          </a>
+          <button type="button" className="nav__cta" onClick={() => openBooking()}>
             Boka tid
           </button>
           <button
@@ -144,12 +149,11 @@ export default function App() {
           <div className="wrap">
             <p className="eyebrow">Just nu</p>
             <div className="features__grid">
-              {FEATURED.map((id, index) => {
+              {FEATURED.map((id) => {
                 const service = serviceById(id);
                 if (!service) return null;
                 return (
                   <article key={id} className="feature">
-                    <p className="feature__index">0{index + 1}</p>
                     <h2>{service.name}</h2>
                     <p>
                       {formatDuration(service.minutes)} · {formatPrice(service.price)}
@@ -262,8 +266,7 @@ export default function App() {
         <div className="wrap footer__grid">
           <div className="footer__brand">
             <p className="footer__logo">
-              Face <span className="footer__amp">&</span> Body
-              <span>Sweden</span>
+              Face & Body <span>Sweden</span>
             </p>
             <p>Klinik för ansikte, kropp och leende. Vid 24/7-gymmet, Högskolan i Kristianstad.</p>
           </div>

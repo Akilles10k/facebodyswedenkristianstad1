@@ -67,12 +67,7 @@ export default function Hero({ hold, onBook }: HeroProps) {
                   <p className="eyebrow">{slide.kicker}</p>
                   <p className="hero__title">
                     {slide.title}
-                    {slide.emphasis && (
-                      <>
-                        <br />
-                        <em>{slide.emphasis}</em>
-                      </>
-                    )}
+                    {slide.emphasis ? ` ${slide.emphasis}` : ""}
                   </p>
                   <p className="hero__text">{slide.text}</p>
                   <button type="button" className="hero__cta" onClick={onBook}>
