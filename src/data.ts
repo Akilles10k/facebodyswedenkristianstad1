@@ -70,10 +70,12 @@ export type HeroSlide = {
  * Facebook links are not direct image files, so the first prototype
  * uses stills plus the clinic's own campaign lines.
  */
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: "valkommen",
-    image: "/hero/klinik.jpg",
+    image: asset("hero/klinik.jpg"),
     alt: "Ljust stilleben med handduk, flaska och tulpaner.",
     position: "center 70%",
     tone: "light",
@@ -90,7 +92,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: "hud",
-    image: "/hero/ansikte.jpg",
+    image: asset("hero/ansikte.jpg"),
     alt: "Ansiktsbehandling där en mask penslas på i ett ljust rum.",
     position: "center 40%",
     tone: "dark",
@@ -100,7 +102,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: "kropp",
-    image: "/hero/massage.jpg",
+    image: asset("hero/massage.jpg"),
     alt: "Massage med olja i ett lugnt behandlingsrum.",
     position: "center 65%",
     tone: "dark",
